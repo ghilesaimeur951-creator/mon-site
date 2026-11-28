@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-11-28T13:25:30Z",
+  "generated_at": "2026-11-28T21:07:56Z",
   "count": 250,
   "items": [
+    {
+      "id": "0682af214998d4165c4d",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-28T17:45:59Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "f8b6c594d05d410830ab",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-28T15:32:49Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
     {
       "id": "dfa374b101675a2c7371",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -271,26 +291,6 @@
       "published_at": "2026-11-26T17:58:42Z",
       "category": "Actualité",
       "severity": "Info"
-    },
-    {
-      "id": "deebe28bb42d9ba3bda4",
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-      "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-26T17:15:27Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "57d73d788295d6a09683",
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-26T15:23:28Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
     },
     {
       "id": "7fd0ba16f450999b3af4",
