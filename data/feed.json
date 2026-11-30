@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-11-30T09:22:02Z",
+  "generated_at": "2026-11-30T22:45:55Z",
   "count": 250,
   "items": [
+    {
+      "id": "744d07f6ce5a9000a1ea",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-30T21:26:26Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "5eb128a773ccda5321f5",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-30T20:18:59Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "06e868b9b24844335d69",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-30T16:20:14Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "cd452867ef807d4e7cb4",
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-30T15:01:11Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "081bd8a024d1a754778e",
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-30T13:08:08Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "e523f01cbecc3cd84114",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-30T12:39:54Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "252ce760fcc858c288fc",
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-30T11:24:10Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "3ca1b700394988bd06cf",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-30T10:10:14Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "79820743db7c5dda9f90",
       "title": "easyDNS data breach exposes customer personal info, AWS keys",
@@ -11,6 +91,96 @@
       "published_at": "2026-11-30T08:53:56Z",
       "category": "Incident",
       "severity": "Moyenne"
+    },
+    {
+      "id": "b2749a5347d1790a1b08",
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+      "source": "CERT-FR",
+      "published_at": "2026-11-30T00:00:00Z",
+      "category": "Alerte",
+      "severity": "Élevée"
+    },
+    {
+      "id": "f991d2e30f5d77eb6a20",
+      "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+      "source": "CERT-FR",
+      "published_at": "2026-11-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "d2daf799c3e99938d26a",
+      "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+      "source": "CERT-FR",
+      "published_at": "2026-11-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "ad4e075716aa277999b7",
+      "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+      "source": "CERT-FR",
+      "published_at": "2026-11-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "0a4e76a020c65b249435",
+      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+      "source": "CERT-FR",
+      "published_at": "2026-11-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "12ab579caea664f5b23a",
+      "title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+      "source": "CERT-FR",
+      "published_at": "2026-11-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "2529078ed5897097fb26",
+      "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+      "source": "CERT-FR",
+      "published_at": "2026-11-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "dae79daaf9000f187511",
+      "title": "CVE-2026-125160 — TYPO3 TYPO3 CMS",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-125160",
+      "source": "CISA KEV",
+      "published_at": "2026-11-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "c5a4a0f509c944dd1bb2",
+      "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS)",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-61500",
+      "source": "CISA KEV",
+      "published_at": "2026-11-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
     },
     {
       "id": "cdf628ffcec0124cd3e6",
@@ -71,86 +241,6 @@
       "published_at": "2026-11-27T18:57:42Z",
       "category": "Incident",
       "severity": "Moyenne"
-    },
-    {
-      "id": "9064d3864e250d5015b7",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T17:06:13Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "0b5d82f7ad3e712fc950",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T15:09:40Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "dc95b561cad3799f3292",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T15:00:10Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "24b01fe057d66b2638e5",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T14:22:06Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "d4f2d117646b8508f6d6",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T11:18:36Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "319bafb516c229f73fd2",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T10:10:15Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "1147158f7c1bb54f94b0",
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T09:56:36Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "b44222591fc1fc506ee5",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T09:08:16Z",
-      "category": "Actualité",
-      "severity": "Info"
     },
     {
       "id": "64422a70855fa32b8e85",
@@ -563,30 +653,10 @@
       "severity": "Élevée"
     },
     {
-      "id": "326f047ea3672e71e19e",
-      "title": "Vulnérabilité dans Laravel (24 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-      "source": "CERT-FR",
-      "published_at": "2026-11-24T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "26885f6bf5a792c5ad79",
       "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-      "source": "CERT-FR",
-      "published_at": "2026-11-24T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "a8a70c9858ce470b480c",
-      "title": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
       "source": "CERT-FR",
       "published_at": "2026-11-24T00:00:00Z",
       "category": "Vulnérabilité",
@@ -623,6 +693,26 @@
       "severity": "Élevée"
     },
     {
+      "id": "a8a70c9858ce470b480c",
+      "title": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-11-24T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "326f047ea3672e71e19e",
+      "title": "Vulnérabilité dans Laravel (24 novembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-11-24T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
       "id": "4e8f759682497ac11942",
       "title": "CVE-2026-132224 — Optimizely Web Experimentation",
       "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
@@ -651,66 +741,6 @@
       "published_at": "2026-11-24T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "116e331dcaff9a7286ba",
-      "title": "Multiples vulnérabilités dans MongoDB (23 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
-      "source": "CERT-FR",
-      "published_at": "2026-11-23T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "e1f0eb52f237bde0e970",
-      "title": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
-      "source": "CERT-FR",
-      "published_at": "2026-11-23T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "f3f320eed0cf2ae5e25a",
-      "title": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
-      "source": "CERT-FR",
-      "published_at": "2026-11-23T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "85da0825497a228a93f1",
-      "title": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
-      "source": "CERT-FR",
-      "published_at": "2026-11-23T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "582a067cd5a6057cd14b",
-      "title": "Vulnérabilité dans Mattermost Server (23 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
-      "source": "CERT-FR",
-      "published_at": "2026-11-23T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "08fa114a2a0d31421fba",
-      "title": "Multiples vulnérabilités dans Roundcube Webmail (23 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1602/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-11-23T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
     },
     {
       "id": "e8d5b20a8847da8169da",
@@ -2003,26 +2033,6 @@
       "severity": "Critique"
     },
     {
-      "id": "1056027367e3bb67f3d0",
-      "title": "CVE-2026-9586 — Sangoma Switchvox",
-      "summary": "Sangoma Switchvox contains a SQL injection vulnerability which allows an unauthenticated remote attacker to execute arbitrary SQL statements against the backend PostgreSQL database using a single crafted request, including database operations and remote code execution.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-9586",
-      "source": "CISA KEV",
-      "published_at": "2026-09-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "cc0a94376411a9d38d96",
-      "title": "CVE-2026-83548 — SonicWall SMA1000 Appliances",
-      "summary": "SonicWall SMA1000 Appliances contains a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to gain unauthorized access to sensitive functionality and perform unauthorized operations.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-83548",
-      "source": "CISA KEV",
-      "published_at": "2026-09-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
       "id": "bfbac0aa9da4ce865e79",
       "title": "Bulletin d'actualité CERTFR-2026-ACT-037 (31 août 2026)",
       "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
@@ -2339,16 +2349,6 @@
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-004/",
       "source": "CERT-FR Alertes",
       "published_at": "2026-03-31T00:00:00Z",
-      "category": "Alerte",
-      "severity": "Élevée"
-    },
-    {
-      "id": "86389b94f95800b051e0",
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-013 (30 mars 2026)",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-013/",
-      "source": "CERT-FR Actualité",
-      "published_at": "2026-03-30T00:00:00Z",
       "category": "Alerte",
       "severity": "Élevée"
     },
