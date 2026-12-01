@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-11-30T22:45:55Z",
+  "generated_at": "2026-12-01T11:20:40Z",
   "count": 250,
   "items": [
+    {
+      "id": "33ee4ab8eb0b1185a9b5",
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-01T10:47:28Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "eb26be830a7fefeb4044",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-01T07:00:00Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "8cc2ffa5ee3792094cae",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-30T23:16:29Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "744d07f6ce5a9000a1ea",
       "title": "Turnitin confirms student data exposed in education platform breach",
@@ -211,36 +241,6 @@
       "published_at": "2026-11-28T17:45:59Z",
       "category": "Menace",
       "severity": "Élevée"
-    },
-    {
-      "id": "f8b6c594d05d410830ab",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-28T15:32:49Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "dfa374b101675a2c7371",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T19:26:04Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "0d3b0b5ebdba7f87505e",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27T18:57:42Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "64422a70855fa32b8e85",
