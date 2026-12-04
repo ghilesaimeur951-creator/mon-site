@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-04T16:10:06Z",
+  "generated_at": "2026-12-04T23:12:02Z",
   "count": 250,
   "items": [
+    {
+      "id": "2fe91a352c37e6905e1c",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-04T21:56:42Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "759baee8b3a13bdf6832",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-04T19:18:19Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "d683d40c566b285c7e42",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-04T18:09:49Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "b34a9440190f07701779",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -203,6 +233,36 @@
       "severity": "Critique"
     },
     {
+      "id": "8a348a87b6222f3a7a20",
+      "title": "CVE-2026-139934 — Microsoft Azure API Management (APIM)",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-139934",
+      "source": "CISA KEV",
+      "published_at": "2026-12-04T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "31a2e674cdc62c1df7d8",
+      "title": "CVE-2026-80325 — Ping Identity PingIDM",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-80325",
+      "source": "CISA KEV",
+      "published_at": "2026-12-04T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "a203cd6d0f8f74ea83cd",
+      "title": "CVE-2026-80326 — Ping Identity PingIDM",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-80326",
+      "source": "CISA KEV",
+      "published_at": "2026-12-04T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
       "id": "c7b610eb86ea2801fd59",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
@@ -241,36 +301,6 @@
       "published_at": "2026-12-03T19:21:39Z",
       "category": "Incident",
       "severity": "Moyenne"
-    },
-    {
-      "id": "456662bd5057a8ec2a15",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-03T15:01:11Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "967ac4629daa9d6473c6",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-03T14:14:17Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "466a4248edb08d80526b",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-03T13:30:00Z",
-      "category": "Actualité",
-      "severity": "Info"
     },
     {
       "id": "184614fd385536940a8e",
@@ -2001,36 +2031,6 @@
       "published_at": "2026-09-02T00:00:00Z",
       "category": "Alerte",
       "severity": "Élevée"
-    },
-    {
-      "id": "1e1ce6ce703084fdff79",
-      "title": "CVE-2026-59822 — BerriAI LiteLLM",
-      "summary": "BerriAI LiteLLM contains an improper authentication vulnerability in the MCP Streamable HTTP endpoint that could allow an unauthenticated attacker to establish an authenticated MCP session using an arbitrary Bearer token.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-59822",
-      "source": "CISA KEV",
-      "published_at": "2026-09-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "e218afa81cf3811b2612",
-      "title": "CVE-2026-48710 — Kludex Starlette",
-      "summary": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chaned with CVE-2026-42271.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-48710",
-      "source": "CISA KEV",
-      "published_at": "2026-09-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "14edc9a03bd9974d8c0b",
-      "title": "CVE-2026-49869 — Kestra Kestra OSS",
-      "summary": "Kestra OSS contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to create and execute arbitrary workflows without credentials.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-49869",
-      "source": "CISA KEV",
-      "published_at": "2026-09-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "bfbac0aa9da4ce865e79",
