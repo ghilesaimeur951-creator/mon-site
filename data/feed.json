@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-07T00:53:20Z",
+  "generated_at": "2026-12-07T09:12:59Z",
   "count": 250,
   "items": [
+    {
+      "id": "948a6179fce41629d0ca",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-07T08:30:41Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
     {
       "id": "674808351629a9f07b01",
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -141,16 +151,6 @@
       "published_at": "2026-12-04T14:15:23Z",
       "category": "Menace",
       "severity": "Élevée"
-    },
-    {
-      "id": "7a0e181a647a3cbd10a4",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-04T13:05:24Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "236be0ffa35b50a017c8",
