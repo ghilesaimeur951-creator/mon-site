@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-06T18:57:24Z",
+  "generated_at": "2026-12-07T00:53:20Z",
   "count": 250,
   "items": [
+    {
+      "id": "674808351629a9f07b01",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-06T21:27:55Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "af75c21e0ebf65af7405",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-06T21:01:30Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "0b5574bdcccb362504cc",
       "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -131,26 +151,6 @@
       "published_at": "2026-12-04T13:05:24Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "1157dacd31f196fe6ca6",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-04T10:50:25Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "edc2f3c402fc8b8b6c46",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-04T09:44:22Z",
-      "category": "Actualité",
-      "severity": "Info"
     },
     {
       "id": "236be0ffa35b50a017c8",
