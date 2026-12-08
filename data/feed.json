@@ -1,7 +1,107 @@
 {
-  "generated_at": "2026-12-08T07:57:23Z",
+  "generated_at": "2026-12-08T19:59:04Z",
   "count": 250,
   "items": [
+    {
+      "id": "6af1902a1093452033a5",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T19:55:16Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "7c15fd53a01f81620290",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T19:34:56Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "22a8a809bdd67cef6a6e",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T19:03:53Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "06e9889f2f7d27b15f04",
+      "title": "New macOS malware hides remote access behind virtual display",
+      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T18:55:03Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "bae5892275585b8df672",
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T18:41:02Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "5ab3877327ab12b9ee5e",
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T16:41:24Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "607006a094eef4ced929",
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T15:01:11Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "c37e32ce8003f8e2669e",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T11:35:20Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "21a118af5a7fd0cba25f",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T09:57:06Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "e8500bfc9d110e587e7d",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T08:38:40Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "b53db712d0ded94361b2",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
@@ -21,6 +121,76 @@
       "published_at": "2026-12-08T01:25:53Z",
       "category": "Actualité",
       "severity": "Info"
+    },
+    {
+      "id": "f168b2d0758c8ea31441",
+      "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-08T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "3183389f70902cb4baf6",
+      "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-08T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "c007c88179668902c860",
+      "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-08T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "623182980257a660492e",
+      "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-08T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "4e523ee7e7b12a533583",
+      "title": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-08T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "a1831682d2292bcf0f05",
+      "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-08T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "6f37b6c9182663173eca",
+      "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-08T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
     },
     {
       "id": "4ce45e8eb6bdb33e1157",
@@ -51,76 +221,6 @@
       "published_at": "2026-12-07T20:30:40Z",
       "category": "Actualité",
       "severity": "Info"
-    },
-    {
-      "id": "25b12c711f53d1ec3838",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T18:25:28Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "26976d8653f2131f4e72",
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T15:00:10Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "ba472f60314b6bc5cecf",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T14:51:42Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "7902961a7a9a25565cec",
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T12:21:42Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "b8d919b7dd6471d619c6",
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T11:18:27Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "ec032da732ad5af81615",
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T09:34:17Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "948a6179fce41629d0ca",
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T08:30:41Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "74e9241038b230ee96f1",
@@ -191,36 +291,6 @@
       "published_at": "2026-12-07T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "674808351629a9f07b01",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06T21:27:55Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "af75c21e0ebf65af7405",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06T21:01:30Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "0b5574bdcccb362504cc",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06T18:36:49Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "236be0ffa35b50a017c8",
@@ -473,76 +543,6 @@
       "severity": "Critique"
     },
     {
-      "id": "f4e220220dd6ed1d672e",
-      "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "637db2d098360262e8da",
-      "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "26c105c958a0292fb7c8",
-      "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "8b498977221e416af1cc",
-      "title": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "f29a3cac2ba519af2c40",
-      "title": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "d09d199c330dce4f79da",
-      "title": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "66ee022d1dfe8178228e",
-      "title": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "b2386849d95cb0f7723b",
       "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
       "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans...",
@@ -553,42 +553,72 @@
       "severity": "Critique"
     },
     {
-      "id": "83ec6503042b446a2c11",
-      "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+      "id": "f4e220220dd6ed1d672e",
+      "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
       "source": "CERT-FR Avis",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
-      "id": "554ba335169e27e2847e",
-      "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+      "id": "26c105c958a0292fb7c8",
+      "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
       "source": "CERT-FR Avis",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
-      "id": "ad5f0928730654030794",
-      "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+      "id": "637db2d098360262e8da",
+      "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
       "source": "CERT-FR Avis",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
-      "id": "32a3e5fae32d11204df1",
-      "title": "Vulnérabilité dans Samba (01 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+      "id": "f29a3cac2ba519af2c40",
+      "title": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
       "source": "CERT-FR Avis",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "d09d199c330dce4f79da",
+      "title": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-02T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "66ee022d1dfe8178228e",
+      "title": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-02T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "8b498977221e416af1cc",
+      "title": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-02T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
     },
@@ -599,36 +629,6 @@
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
       "source": "CERT-FR Avis",
       "published_at": "2026-12-01T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "2529078ed5897097fb26",
-      "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-11-30T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "f991d2e30f5d77eb6a20",
-      "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-11-30T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "ad4e075716aa277999b7",
-      "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-11-30T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
     },
