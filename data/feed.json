@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-07T22:50:37Z",
+  "generated_at": "2026-12-08T07:57:23Z",
   "count": 250,
   "items": [
+    {
+      "id": "b53db712d0ded94361b2",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T07:36:09Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "372747007977091aa4dd",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T01:25:53Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "4ce45e8eb6bdb33e1157",
       "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
@@ -199,26 +219,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "source": "BleepingComputer",
       "published_at": "2026-12-06T18:36:49Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "94f3bf2a7f05b04edc73",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06T17:23:14Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "e0730224fe35111a2f5a",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06T15:13:25Z",
       "category": "Incident",
       "severity": "Moyenne"
     },
