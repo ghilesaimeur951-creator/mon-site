@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-08T19:59:04Z",
+  "generated_at": "2026-12-09T04:34:01Z",
   "count": 250,
   "items": [
+    {
+      "id": "433d32e698ddc97a7b34",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T22:56:57Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "f74b2f751269db8a3c59",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T22:26:09Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "f50e5b00b3a86ef43f35",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T21:55:55Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "67eacec2ed8a17575902",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T20:55:48Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "6af1902a1093452033a5",
       "title": "Microsoft releases Windows 10 KB5134642 extended security update",
@@ -113,16 +153,6 @@
       "severity": "Info"
     },
     {
-      "id": "372747007977091aa4dd",
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-08T01:25:53Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
       "id": "f168b2d0758c8ea31441",
       "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
       "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
@@ -191,36 +221,6 @@
       "published_at": "2026-12-08T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
-    },
-    {
-      "id": "4ce45e8eb6bdb33e1157",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T22:32:02Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "20d60771357a1ad27d88",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T22:15:18Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "cb0155aefa4ac046e99d",
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T20:30:40Z",
-      "category": "Actualité",
-      "severity": "Info"
     },
     {
       "id": "74e9241038b230ee96f1",
