@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-09T18:24:06Z",
+  "generated_at": "2026-12-10T07:45:41Z",
   "count": 250,
   "items": [
+    {
+      "id": "8e409a758871572f702a",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-10T07:35:31Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "3fc67faed671041e1f41",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-09T23:05:10Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "e796232c43d6b38290bb",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-09T20:57:15Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "671702f3fca85e443399",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-09T20:11:08Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "c9e11de9164cd187d3ca",
       "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
@@ -303,6 +343,26 @@
       "severity": "Élevée"
     },
     {
+      "id": "b89ad9dc100ca9d3340b",
+      "title": "CVE-2026-23871 — Meta Platforms WhatsApp",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-23871",
+      "source": "CISA KEV",
+      "published_at": "2026-12-09T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "1d5fae1a08f2f6cde077",
+      "title": "CVE-2026-52910 — Linux Kernel",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-52910",
+      "source": "CISA KEV",
+      "published_at": "2026-12-09T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
       "id": "24dd9105fc477ba47ec2",
       "title": "CVE-2026-142748 — Microsoft .NET Framework",
       "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
@@ -371,46 +431,6 @@
       "published_at": "2026-12-08T21:55:55Z",
       "category": "Incident",
       "severity": "Moyenne"
-    },
-    {
-      "id": "67eacec2ed8a17575902",
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-08T20:55:48Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "6af1902a1093452033a5",
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-08T19:55:16Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "7c15fd53a01f81620290",
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-08T19:34:56Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "22a8a809bdd67cef6a6e",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-08T19:03:53Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "f168b2d0758c8ea31441",
@@ -2017,26 +2037,6 @@
       "title": "CVE-2025-25249 — Fortinet Multiple Products",
       "summary": "Fortinet FortiOS, FortiSwitchManager, and FortiSASE contain a heap-based buffer overflow vulnerability that allows an attacker to execute unauthorized code or commands via specially crafted packets.",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2025-25249",
-      "source": "CISA KEV",
-      "published_at": "2026-09-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "5031b36fcd64d2620e60",
-      "title": "CVE-2026-87491 — Google Chromium V8",
-      "summary": "Google Chromium V8 contains an out of bounds write vulnerability that allows a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-87491",
-      "source": "CISA KEV",
-      "published_at": "2026-09-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "d3bcfa2a7c76d71cadd5",
-      "title": "CVE-2026-20079 — Cisco Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management",
-      "summary": "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management contain an authentication Bypass using an alternate path or channel vulnerability that could allow an unauthenticated, remote attacker to bypass authentication and execute script files on an affected device to obtain root access to the underlying operating system.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-20079",
       "source": "CISA KEV",
       "published_at": "2026-09-09T00:00:00Z",
       "category": "Vulnérabilité",
