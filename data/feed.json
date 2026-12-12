@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-11T15:55:50Z",
+  "generated_at": "2026-12-12T07:56:49Z",
   "count": 250,
   "items": [
+    {
+      "id": "1b26112c146fc375fa5d",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T20:16:48Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "cc540a0c6027b7f1e13e",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T19:28:28Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "7d1b3c3c2e08f88f8bdb",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T18:20:25Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "4e4babceed0bc230df57",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T17:48:35Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "d0778446be3fc5b8e0bc",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T17:30:58Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "0d050d0a2e1157bddd6e",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T17:09:20Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
     {
       "id": "99b292fc730de49bbdbc",
       "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
@@ -203,6 +263,16 @@
       "severity": "Élevée"
     },
     {
+      "id": "a6fb7497045ac0219554",
+      "title": "CVE-2026-140097 — Vite Vite",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-140097",
+      "source": "CISA KEV",
+      "published_at": "2026-12-11T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
       "id": "3452fe20104f71c124a0",
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
       "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
@@ -241,66 +311,6 @@
       "published_at": "2026-12-10T20:18:19Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "a7fcf3635d256d6101c4",
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T19:39:59Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "5a6cbae676f306614d90",
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T17:28:06Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "2ae754d780f21b5551cb",
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T17:14:11Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "d0c85415aaa78f0acf4b",
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T14:04:41Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "37d33bf973e69dec02d1",
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T12:15:11Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "e5778afaf4b2940b7e84",
-      "title": "Microsoft fixes printing issues triggered by security updates",
-      "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T10:52:26Z",
-      "category": "Actualité",
-      "severity": "Info"
     },
     {
       "id": "40ae5af93007fc8392db",
@@ -2037,16 +2047,6 @@
       "title": "CVE-2026-42018 — JFrog Artifactory",
       "summary": "JFrog Artifactory contains an improper authentication vulnerability that could return an internal anonymous-user token to an unauthenticated caller when anonymous access is disabled, potentially exposing sensitive resources.",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-42018",
-      "source": "CISA KEV",
-      "published_at": "2026-09-11T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "f88ad91f9ff371ddeaa6",
-      "title": "CVE-2026-85706 — GitLab Community Edition and Enterprise Edition",
-      "summary": "GitLab Community Edition and Enterprise Edition contains a path traversal vulnerability that allows an unauthenticated user to read arbitrary files due to an improper path confinement and missing authentication enforcement in the repository commits API.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-85706",
       "source": "CISA KEV",
       "published_at": "2026-09-11T00:00:00Z",
       "category": "Vulnérabilité",
