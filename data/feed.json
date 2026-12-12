@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-12T07:56:49Z",
+  "generated_at": "2026-12-12T23:37:09Z",
   "count": 250,
   "items": [
+    {
+      "id": "5c6824066ad9658c236c",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-12T17:50:56Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "ae974a2158d68d1270d2",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-12T15:16:54Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "15777dabaecf73c1b0c8",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-12T14:10:19Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
     {
       "id": "1b26112c146fc375fa5d",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -281,36 +311,6 @@
       "published_at": "2026-12-10T23:15:51Z",
       "category": "Menace",
       "severity": "Élevée"
-    },
-    {
-      "id": "d9c92f87278d230679fc",
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T22:37:40Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "34d4aebbbdc025dc2e5c",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T21:38:10Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "65410d09bff03b02b258",
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T20:18:19Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "40ae5af93007fc8392db",
