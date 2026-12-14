@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-13T10:16:34Z",
+  "generated_at": "2026-12-14T02:03:54Z",
   "count": 250,
   "items": [
+    {
+      "id": "e09c4e9a2870d8e080b7",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-13T15:26:13Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "5c6824066ad9658c236c",
       "title": "EVE Online data breach exposes players' real-world identities",
@@ -301,16 +311,6 @@
       "published_at": "2026-12-11T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "3452fe20104f71c124a0",
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T23:15:51Z",
-      "category": "Menace",
-      "severity": "Élevée"
     },
     {
       "id": "40ae5af93007fc8392db",
