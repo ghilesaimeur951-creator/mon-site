@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-12-14T02:03:54Z",
+  "generated_at": "2026-12-14T17:16:37Z",
   "count": 250,
   "items": [
+    {
+      "id": "f78f25fc8e8c0eb5f895",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T16:36:17Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "391332787282f5859d63",
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T15:01:11Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "bf1601f51e87cd7516f6",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T14:04:56Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "faa2dda03556962bb899",
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T12:53:26Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "9715289c95729577b3a7",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T11:46:23Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "1c675b23fd6db7a776a0",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T10:40:07Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "884bf4bb48cdc6ff1cba",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T08:44:29Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "d6c4255275302c42b5ea",
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploitée d'une analyse de risques pour prioriser l'application...",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-14T00:00:00Z",
+      "category": "Alerte",
+      "severity": "Élevée"
+    },
+    {
+      "id": "d64dc3515629827c50d1",
+      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-14T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
     {
       "id": "e09c4e9a2870d8e080b7",
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
@@ -81,76 +171,6 @@
       "published_at": "2026-12-11T17:48:35Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "d0778446be3fc5b8e0bc",
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T17:30:58Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "0d050d0a2e1157bddd6e",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T17:09:20Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "99b292fc730de49bbdbc",
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T15:01:11Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "3eb49802400ec65bef1c",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T10:58:58Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "b54d0e4b953a6716ad0a",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T09:34:17Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "a828ae62b0d872e97851",
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T08:23:15Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "70e95a10eac110f1aa83",
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T07:04:46Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "31b73be758e363a706fc",
@@ -453,16 +473,6 @@
       "severity": "Critique"
     },
     {
-      "id": "239e767915e8b3626183",
-      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "e1b7e163401b25382df9",
       "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
@@ -543,16 +553,6 @@
       "severity": "Élevée"
     },
     {
-      "id": "3fd5b6790cb0adb3d894",
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "ab266817844a6f30f60d",
       "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
@@ -585,12 +585,12 @@
     {
       "id": "daed721da8c3136093a1",
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
-      "summary": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourner des...",
+      "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a...",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "source": "CERT-FR",
       "published_at": "2026-12-09T00:00:00Z",
       "category": "Vulnérabilité",
-      "severity": "Critique"
+      "severity": "Élevée"
     },
     {
       "id": "1c428a7480d22b1b37cf",
@@ -603,20 +603,30 @@
       "severity": "Élevée"
     },
     {
-      "id": "4335deab33115e013e3a",
-      "title": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+      "id": "94f92203d5a9e42df271",
+      "title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
       "source": "CERT-FR Avis",
       "published_at": "2026-12-09T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
-      "id": "94f92203d5a9e42df271",
-      "title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+      "id": "3fd5b6790cb0adb3d894",
+      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-09T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "239e767915e8b3626183",
+      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
       "source": "CERT-FR Avis",
       "published_at": "2026-12-09T00:00:00Z",
       "category": "Vulnérabilité",
@@ -2371,16 +2381,6 @@
       "published_at": "2026-04-13T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "9ae13366d93123fc671e",
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-015 (07 avril 2026)",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-015/",
-      "source": "CERT-FR Actualité",
-      "published_at": "2026-04-07T00:00:00Z",
-      "category": "Alerte",
-      "severity": "Élevée"
     },
     {
       "id": "e4f756b9007135949091",
