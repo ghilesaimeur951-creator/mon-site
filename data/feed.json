@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-14T17:16:37Z",
+  "generated_at": "2026-12-15T13:23:09Z",
   "count": 250,
   "items": [
+    {
+      "id": "c157087e4efda944e37e",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T11:14:19Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "277fcc96c34930befff1",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T09:54:27Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "83d46b96bd2709573986",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T08:55:30Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "f2f5b571ce12891dfe0a",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T08:47:51Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "c21cd2555f3203e07067",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T07:29:12Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "b9b5ae5da7aee7c87b4b",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T21:56:54Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "898c6464c1b008c70fce",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T20:59:49Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "bf850b9468922aabd285",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T19:32:22Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
     {
       "id": "f78f25fc8e8c0eb5f895",
       "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
@@ -91,86 +171,6 @@
       "published_at": "2026-12-14T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
-    },
-    {
-      "id": "e09c4e9a2870d8e080b7",
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-13T15:26:13Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "5c6824066ad9658c236c",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-12T17:50:56Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "ae974a2158d68d1270d2",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-12T15:16:54Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "15777dabaecf73c1b0c8",
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-12T14:10:19Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "1b26112c146fc375fa5d",
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T20:16:48Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "cc540a0c6027b7f1e13e",
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T19:28:28Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "7d1b3c3c2e08f88f8bdb",
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T18:20:25Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "4e4babceed0bc230df57",
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T17:48:35Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "31b73be758e363a706fc",
