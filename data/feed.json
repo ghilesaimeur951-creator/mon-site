@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-15T13:23:09Z",
+  "generated_at": "2026-12-16T06:41:51Z",
   "count": 250,
   "items": [
+    {
+      "id": "1eb1a0c9f2bbd2e9a92d",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T20:53:52Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "d7f0924d219c0d15cb9b",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T20:00:03Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "0200a934a9174ce3cafe",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T16:18:25Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "14a6436aaf2efbe57532",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T16:00:30Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "6a8be1d8e01ebc486153",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T15:01:11Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "c157087e4efda944e37e",
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
@@ -53,6 +103,26 @@
       "severity": "Moyenne"
     },
     {
+      "id": "d2ec140cbdb6673d1ffc",
+      "title": "CVE-2026-142119 — ONLYOFFICE Workspace",
+      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-142119",
+      "source": "CISA KEV",
+      "published_at": "2026-12-15T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "bbdadd0f95a4da03d9c6",
+      "title": "CVE-2026-123903 — Broadcom VMware vCenter Server",
+      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-123903",
+      "source": "CISA KEV",
+      "published_at": "2026-12-15T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
       "id": "b9b5ae5da7aee7c87b4b",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
       "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
@@ -101,56 +171,6 @@
       "published_at": "2026-12-14T15:01:11Z",
       "category": "Menace",
       "severity": "Élevée"
-    },
-    {
-      "id": "bf1601f51e87cd7516f6",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T14:04:56Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "faa2dda03556962bb899",
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T12:53:26Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "9715289c95729577b3a7",
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T11:46:23Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "1c675b23fd6db7a776a0",
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T10:40:07Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "884bf4bb48cdc6ff1cba",
-      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T08:44:29Z",
-      "category": "Actualité",
-      "severity": "Info"
     },
     {
       "id": "d6c4255275302c42b5ea",
@@ -2037,26 +2057,6 @@
       "title": "CVE-2026-84869 — ConnectWise ScreenConnect",
       "summary": "ConnectWise ScreenConnect contains both an improper privilege management and missing authorization vulnerability that may allow an attacker to transfer and execute files through an active remote session without authorization or host confirmation.",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-84869",
-      "source": "CISA KEV",
-      "published_at": "2026-09-11T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "dfcf4f8b4add45ba45fb",
-      "title": "CVE-2026-42016 — JFrog Artifactory",
-      "summary": "JFrog Artifactory contains an incorrect authorization vulnerability that leads to a privilege escalation attack due to a validation check of the token signature/issuer and not the token’s scope.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-42016",
-      "source": "CISA KEV",
-      "published_at": "2026-09-11T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "3d5500ac044a01092b77",
-      "title": "CVE-2026-42018 — JFrog Artifactory",
-      "summary": "JFrog Artifactory contains an improper authentication vulnerability that could return an internal anonymous-user token to an unauthenticated caller when anonymous access is disabled, potentially exposing sensitive resources.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-42018",
       "source": "CISA KEV",
       "published_at": "2026-09-11T00:00:00Z",
       "category": "Vulnérabilité",
