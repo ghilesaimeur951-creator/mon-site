@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-16T23:33:47Z",
+  "generated_at": "2026-12-17T03:31:16Z",
   "count": 250,
   "items": [
+    {
+      "id": "9fa8a75a384ef94d8e8a",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T01:34:34Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
     {
       "id": "a054b7191c8600683eac",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -381,16 +391,6 @@
       "published_at": "2026-12-16T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "1eb1a0c9f2bbd2e9a92d",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-15T20:53:52Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "249947d6fe5fa9262c7d",
