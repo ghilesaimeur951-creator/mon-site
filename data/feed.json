@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-17T16:55:25Z",
+  "generated_at": "2026-12-17T20:51:42Z",
   "count": 250,
   "items": [
+    {
+      "id": "bcd2b6e5002fddf87108",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T20:19:23Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "e4ecb6da9d95a11243b9",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T19:24:00Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "3ca778241461d5be6eb7",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T17:32:37Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
     {
       "id": "53ccede5130ce8b5de8e",
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -133,6 +163,36 @@
       "severity": "Élevée"
     },
     {
+      "id": "a6f0617856340188a06d",
+      "title": "CVE-2026-151754 — Barracuda Networks Email Security Gateway (ESG)",
+      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-151754",
+      "source": "CISA KEV",
+      "published_at": "2026-12-17T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "8c037f96cd6fac93c631",
+      "title": "CVE-2026-154269 — Drupal Core",
+      "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-154269",
+      "source": "CISA KEV",
+      "published_at": "2026-12-17T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "11ab5812c5fd033353bc",
+      "title": "CVE-2026-133146 — Ping Identity PingAM",
+      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-133146",
+      "source": "CISA KEV",
+      "published_at": "2026-12-17T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
       "id": "a054b7191c8600683eac",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
@@ -159,36 +219,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
       "source": "BleepingComputer",
       "published_at": "2026-12-16T20:46:03Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "f01c21f5df2ef6042c26",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T20:42:34Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "066f79af961a404722a6",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T19:04:36Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "4d78e6cfa35c4916ffe5",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T18:15:05Z",
       "category": "Incident",
       "severity": "Moyenne"
     },
@@ -2001,36 +2031,6 @@
       "published_at": "2026-10-02T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
-    },
-    {
-      "id": "a9d56968b84cd0bb90c9",
-      "title": "CVE-2026-102490 — Zammad GmbH Zammad",
-      "summary": "Zammad GmbH Zammad contains an improper privilege management vulnerability that can allow the local zammad user to escalate privileges to root. This vulnerability can be chained with CVE-2026-102489.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-102490",
-      "source": "CISA KEV",
-      "published_at": "2026-10-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "924a07d77183e724a0e6",
-      "title": "CVE-2026-102489 — Zammad GmbH Zammad",
-      "summary": "Zammad GmbH Zammad contains a session fixation vulnerability that can lead to remote code execution as the zammad user. This vulnerability can be chained with CVE-2026-102490.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-102489",
-      "source": "CISA KEV",
-      "published_at": "2026-10-02T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "9ba609d9afe5d95bd939",
-      "title": "CVE-2026-104286 — Fortinet FortiMail",
-      "summary": "Fortinet FortiMail contains a path traversal and an improper neutralization of NULL byte or NULL character vulnerability that may allow an unauthenticated attacker to write arbitrary files on the underlying system via crafted HTTP or HTTPS requests.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-104286",
-      "source": "CISA KEV",
-      "published_at": "2026-10-01T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "70a1d4bcb93ec7a2c417",
