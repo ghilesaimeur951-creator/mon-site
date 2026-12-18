@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-18T16:29:40Z",
+  "generated_at": "2026-12-18T20:43:56Z",
   "count": 250,
   "items": [
+    {
+      "id": "a0648b0097d0a2f4db70",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T20:12:09Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "534a0c47b29588de0557",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T19:54:51Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "7ee42d518a191b45d042",
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -83,6 +103,106 @@
       "severity": "Élevée"
     },
     {
+      "id": "7251cd4d10757750d817",
+      "title": "CVE-2026-152070 — Acronis Acronis Backup",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-152070",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "ddaa68a92c11360668c6",
+      "title": "CVE-2026-152079 — Acronis Acronis Backup",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-152079",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "a09bfb315bddf202b07e",
+      "title": "CVE-2026-146888 — Mitel MiCollab",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-146888",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "18d6a19cf6583949e64b",
+      "title": "CVE-2026-146879 — Mitel MiCollab",
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-146879",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "9dc044cf59804a912e5c",
+      "title": "CVE-2026-146868 — Mitel MiCollab and MiVoice",
+      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-146868",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "8376efe0184d66e35e18",
+      "title": "CVE-2026-146859 — Mitel MiCollab",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-146859",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "41333425c622c59e0104",
+      "title": "CVE-2026-146857 — Mitel MiCollab",
+      "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-146857",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "b0473844acd4dfb16715",
+      "title": "CVE-2026-155117 — Mitel MiCollab",
+      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-155117",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "02b829e5b5779fe043c3",
+      "title": "CVE-2026-155111 — Mitel MiCollab",
+      "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-155111",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "4a67f075eee2c05e457c",
+      "title": "CVE-2026-155112 — Mitel MiCollab",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-155112",
+      "source": "CISA KEV",
+      "published_at": "2026-12-18T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
       "id": "bcd2b6e5002fddf87108",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
@@ -161,26 +281,6 @@
       "published_at": "2026-12-17T13:24:48Z",
       "category": "Incident",
       "severity": "Moyenne"
-    },
-    {
-      "id": "717eb19818164105ef40",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T12:21:42Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "16149837b78154fcb16a",
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T11:19:46Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "4b1dc276d57b9aea4bf3",
@@ -1017,26 +1117,6 @@
       "title": "CVE-2026-139934 — Microsoft Azure API Management (APIM)",
       "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-139934",
-      "source": "CISA KEV",
-      "published_at": "2026-12-04T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "31a2e674cdc62c1df7d8",
-      "title": "CVE-2026-80325 — Ping Identity PingIDM",
-      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-80325",
-      "source": "CISA KEV",
-      "published_at": "2026-12-04T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "a203cd6d0f8f74ea83cd",
-      "title": "CVE-2026-80326 — Ping Identity PingIDM",
-      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-80326",
       "source": "CISA KEV",
       "published_at": "2026-12-04T00:00:00Z",
       "category": "Vulnérabilité",
@@ -1923,26 +2003,6 @@
       "severity": "Critique"
     },
     {
-      "id": "e1e7b18cd421ef1fe19e",
-      "title": "CVE-2026-104935 — Ivanti Connect Secure",
-      "summary": "Ivanti Connect Secure contains an authentication bypass by spoofing vulnerability that allows a remote unauthenticated attacker to execute arbitrary commands.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-104935",
-      "source": "CISA KEV",
-      "published_at": "2026-10-13T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "757eb4bc1562eed2b0fa",
-      "title": "CVE-2026-96951 — Microsoft Windows",
-      "summary": "Microsoft Windows Shell contains a command injection vulnerability that allows an unauthorized attacker to bypass a security feature over a network.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-96951",
-      "source": "CISA KEV",
-      "published_at": "2026-10-13T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
       "id": "4ba4f2abd6b7bd5e6166",
       "title": "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
       "summary": "Le CERT-FR a connaissance de nombreuses compromissions des controleurs à distance d'installation de réfrigération Danfoss série AK-SM, AK-SC ainsi que Copeland xweb et Dixell xweb. De manière générale l'exposition d'une interface de gestion sur Internet est contraire aux bonnes pratiques.",
@@ -1963,56 +2023,6 @@
       "severity": "Élevée"
     },
     {
-      "id": "373ee4b138d85d0c9908",
-      "title": "CVE-2015-5477 — ISC BIND",
-      "summary": "ISC BIND contains a data processing errors vulnerability that could allow remote attackers to cause a denial of service via TKEY queries.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2015-5477",
-      "source": "CISA KEV",
-      "published_at": "2026-10-08T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "f12c64964ed917d773d8",
-      "title": "CVE-2016-3081 — Apache Struts",
-      "summary": "Apache Struts contains a command injection vulnerability that could allow remote attackers to execute arbitrary code via method:prefix when Dynamic Method Invocation is enabled.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2016-3081",
-      "source": "CISA KEV",
-      "published_at": "2026-10-08T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "9e8c1fb28446f75c78c3",
-      "title": "CVE-2023-22894 — Strapi Strapi",
-      "summary": "Strapi contains a cleartext storage of sensitive information vulnerability that could allow attackers with access to the admin panel to discover sensitive user details via the query filter. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version. This vulnerability can be chained with CVE-2023-22621 to achieve remote code execution.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2023-22894",
-      "source": "CISA KEV",
-      "published_at": "2026-10-08T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "c3acaaaad4f2b7ee168a",
-      "title": "CVE-2021-3199 — ONLYOFFICE Docs",
-      "summary": "ONLYOFFICE Docs contains a path traversal vulnerability that can occur when JWT is used, via a /.. sequence in an image upload parameter and could allow for remote code execution.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2021-3199",
-      "source": "CISA KEV",
-      "published_at": "2026-10-08T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "acfa7316f2b25bfedf86",
-      "title": "CVE-2015-3306 — ProFTPD ProFTPD",
-      "summary": "ProFTPD contains an improper access control vulnerability that could allow remote attackers to read and write to arbitrary files via the site cpfr and site cpto commands.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2015-3306",
-      "source": "CISA KEV",
-      "published_at": "2026-10-08T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
       "id": "348790567a7f8a9ea30e",
       "title": "Bulletin d'actualité CERTFR-2026-ACT-042 (05 octobre 2026)",
       "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
@@ -2021,16 +2031,6 @@
       "published_at": "2026-10-05T00:00:00Z",
       "category": "Alerte",
       "severity": "Élevée"
-    },
-    {
-      "id": "44e103c4a97ab86e7fb2",
-      "title": "CVE-2026-88779 — Citrix NetScaler",
-      "summary": "Citrix NetScaler ADC (formerly Citrix ADC) and Citrix NetScaler Gateway (formerly Citrix Gateway) contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for a denial of service.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-88779",
-      "source": "CISA KEV",
-      "published_at": "2026-10-04T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "273c54886b2a02cb63ee",
