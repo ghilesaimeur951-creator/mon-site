@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-18T04:27:59Z",
+  "generated_at": "2026-12-18T10:42:51Z",
   "count": 250,
   "items": [
+    {
+      "id": "9081b49b64df400b36bd",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T10:20:40Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "397dab330672dc330fbf",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T09:16:32Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "e164c92de51000c36500",
+      "title": "1Password links November security breach to fake job interview",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T08:13:51Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
     {
       "id": "bcd2b6e5002fddf87108",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -124,7 +154,7 @@
     },
     {
       "id": "4b1dc276d57b9aea4bf3",
-      "title": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
+      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
       "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 actuellement) d’un...",
       "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
       "source": "CERT-FR",
@@ -143,10 +173,30 @@
       "severity": "Élevée"
     },
     {
+      "id": "e10dce77908f8dc24069",
+      "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-17T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
       "id": "82a313af030d688e0d1f",
       "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-17T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "8043178bf25ea4bf5b95",
+      "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
       "source": "CERT-FR",
       "published_at": "2026-12-17T00:00:00Z",
       "category": "Vulnérabilité",
@@ -191,36 +241,6 @@
       "published_at": "2026-12-17T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "a054b7191c8600683eac",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T22:32:21Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "1e64354fdf3d7ace9931",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T21:37:40Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "af70d9bd71e2e700b0c4",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T20:46:03Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "b1894e2648a823596778",
@@ -823,26 +843,6 @@
       "severity": "Élevée"
     },
     {
-      "id": "32fc37f5f44e4102f479",
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "d9bd742e3250f743c589",
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "daed721da8c3136093a1",
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
       "summary": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance sur la/les machine(s) impactée(s). L'éditeur propose un...",
@@ -860,26 +860,6 @@
       "source": "CERT-FR Alertes",
       "published_at": "2026-12-09T00:00:00Z",
       "category": "Alerte",
-      "severity": "Élevée"
-    },
-    {
-      "id": "01c29d8eba1a25710144",
-      "title": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "ce84f40ab799fbcd19b8",
-      "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
@@ -907,6 +887,26 @@
       "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
       "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-09T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "d9bd742e3250f743c589",
+      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-09T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "32fc37f5f44e4102f479",
+      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
       "source": "CERT-FR Avis",
       "published_at": "2026-12-09T00:00:00Z",
       "category": "Vulnérabilité",
