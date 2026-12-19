@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-19T14:57:23Z",
+  "generated_at": "2026-12-19T18:59:01Z",
   "count": 250,
   "items": [
+    {
+      "id": "69409391dcca332bda76",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-19T15:26:32Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "6ef2aa8a40362a04aa78",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-19T15:17:34Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "d457d4f47937b0f77f31",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -261,26 +281,6 @@
       "published_at": "2026-12-17T16:38:25Z",
       "category": "Actualité",
       "severity": "Info"
-    },
-    {
-      "id": "fa2520f70da195395bdb",
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T15:29:51Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "ca265c59c926456fa022",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T15:01:11Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
     },
     {
       "id": "4b1dc276d57b9aea4bf3",
