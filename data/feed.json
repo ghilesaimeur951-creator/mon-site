@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-20T10:58:46Z",
+  "generated_at": "2026-12-20T15:57:15Z",
   "count": 250,
   "items": [
+    {
+      "id": "64c9a29ff2bc00dc7a36",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-20T15:26:44Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "69409391dcca332bda76",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -271,16 +281,6 @@
       "published_at": "2026-12-17T17:32:37Z",
       "category": "Menace",
       "severity": "Élevée"
-    },
-    {
-      "id": "53ccede5130ce8b5de8e",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T16:38:25Z",
-      "category": "Actualité",
-      "severity": "Info"
     },
     {
       "id": "4b1dc276d57b9aea4bf3",
