@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-21T17:23:34Z",
+  "generated_at": "2026-12-21T23:43:07Z",
   "count": 250,
   "items": [
+    {
+      "id": "c5e761caf55380e212b8",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21T23:00:16Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "6bbd18f9053e9eff3f20",
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21T21:02:55Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "64d0ad083c16361eb640",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21T19:02:59Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "70e7cc9552d3c1ac57bd",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -13,10 +43,10 @@
       "severity": "Élevée"
     },
     {
-      "id": "5a3717a4d30f89e08ca3",
-      "title": "Coinbase data breach exposes customer KYC verification information",
+      "id": "caa805b824a98fa821f8",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
       "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
       "source": "BleepingComputer",
       "published_at": "2026-12-21T15:26:55Z",
       "category": "Incident",
@@ -131,36 +161,6 @@
       "published_at": "2026-12-18T20:12:09Z",
       "category": "Incident",
       "severity": "Moyenne"
-    },
-    {
-      "id": "534a0c47b29588de0557",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18T19:54:51Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "7ee42d518a191b45d042",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18T15:00:10Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "f9a8b23a89fb60bde628",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18T11:24:48Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "0f6b0cbc88128e070f65",
