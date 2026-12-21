@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-21T07:53:43Z",
+  "generated_at": "2026-12-21T17:23:34Z",
   "count": 250,
   "items": [
+    {
+      "id": "70e7cc9552d3c1ac57bd",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21T16:01:21Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "5a3717a4d30f89e08ca3",
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21T15:26:55Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "656b04257dac10fd5b0d",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21T15:01:11Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "b2bcd6346d2677357b26",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21T12:56:24Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "bc5697cd3cf6469ea80d",
+      "title": "European railway operator Eurostar discloses data breach",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21T11:38:02Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "3caf7667a0108ef4f534",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
@@ -11,6 +61,16 @@
       "published_at": "2026-12-21T03:53:54Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
+    },
+    {
+      "id": "f432caf154da4852ea75",
+      "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+      "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une augmentation des compromissions de...",
+      "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-21T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
     },
     {
       "id": "64c9a29ff2bc00dc7a36",
@@ -101,36 +161,6 @@
       "published_at": "2026-12-18T11:24:48Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "9081b49b64df400b36bd",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18T10:20:40Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "397dab330672dc330fbf",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18T09:16:32Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "e164c92de51000c36500",
-      "title": "1Password links November security breach to fake job interview",
-      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18T08:13:51Z",
-      "category": "Menace",
-      "severity": "Élevée"
     },
     {
       "id": "0f6b0cbc88128e070f65",
@@ -261,26 +291,6 @@
       "published_at": "2026-12-18T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "bcd2b6e5002fddf87108",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T20:19:23Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "e4ecb6da9d95a11243b9",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T19:24:00Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "4b1dc276d57b9aea4bf3",
@@ -873,16 +883,6 @@
       "severity": "Critique"
     },
     {
-      "id": "58da11eda62ce9bc2a34",
-      "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "bb65c62e93d259ec2f6d",
       "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
@@ -897,9 +897,9 @@
       "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
       "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-      "source": "CERT-FR",
+      "source": "CERT-FR Alertes",
       "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
+      "category": "Alerte",
       "severity": "Élevée"
     },
     {
@@ -917,6 +917,16 @@
       "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-10T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "58da11eda62ce9bc2a34",
+      "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
       "source": "CERT-FR Avis",
       "published_at": "2026-12-10T00:00:00Z",
       "category": "Vulnérabilité",
@@ -1135,11 +1145,11 @@
     {
       "id": "b2386849d95cb0f7723b",
       "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
-      "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans...",
+      "summary": "**[Mise à jour du 21 décembre 2026]** Le 17 décembre 2026, Mitel a mis à jour son bulletin de sécurité MISA-2026-0015 dans lequel il mentionne les versions de correctif à appliquer aux logiciels vulnérables ainsi que les identifiants et le descriptif des vulnérabilités corrigées. L'éditeur...",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-      "source": "CERT-FR Alertes",
+      "source": "CERT-FR",
       "published_at": "2026-12-02T00:00:00Z",
-      "category": "Alerte",
+      "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
@@ -2480,16 +2490,6 @@
       "source": "CERT-FR Alertes",
       "published_at": "2025-12-05T00:00:00Z",
       "category": "Alerte",
-      "severity": "Élevée"
-    },
-    {
-      "id": "fc7125392dd2d2ab27f1",
-      "title": "Téléphones mobiles : État de la menace depuis 2015 (26 novembre 2025)",
-      "summary": "English version : 🇬🇧 Les téléphones mobiles font aujourd'hui partie du quotidien. L'augmentation croissante des usages, aussi bien liés à la vie personnelle que professionnelle, en font une cible de choix pour les attaquants. Comme tout équipement informatique, et bien que de nouvelles mesures de...",
-      "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
-      "source": "CERT-FR Menaces",
-      "published_at": "2025-11-26T00:00:00Z",
-      "category": "Menace",
       "severity": "Élevée"
     },
     {
