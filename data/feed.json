@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-22T04:15:08Z",
+  "generated_at": "2026-12-22T11:39:04Z",
   "count": 250,
   "items": [
+    {
+      "id": "a975261c6ae60f38284c",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-22T11:11:31Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "274032c4af2c78e38291",
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-22T10:05:05Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "9cf35704c6e8993b952d",
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-22T09:01:11Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "c5e761caf55380e212b8",
       "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -129,36 +159,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "source": "BleepingComputer",
       "published_at": "2026-12-19T15:17:34Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "d457d4f47937b0f77f31",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18T22:41:27Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "a9d9c2845c9fdb0b41b5",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18T21:11:31Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "a0648b0097d0a2f4db70",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18T20:12:09Z",
       "category": "Incident",
       "severity": "Moyenne"
     },
