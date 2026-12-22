@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-22T11:39:04Z",
+  "generated_at": "2026-12-22T18:15:47Z",
   "count": 250,
   "items": [
+    {
+      "id": "bf5cae539fd59ecf62b2",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-22T16:32:08Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "2b58a55869d5c2f8abc9",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-22T15:36:47Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "3e2165c83fe6763132b3",
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-22T12:17:34Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "a975261c6ae60f38284c",
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -24,13 +54,53 @@
     },
     {
       "id": "9cf35704c6e8993b952d",
-      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
       "source": "BleepingComputer",
       "published_at": "2026-12-22T09:01:11Z",
       "category": "Incident",
       "severity": "Moyenne"
+    },
+    {
+      "id": "48b68986e05ea7bb81d7",
+      "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-22T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "03a46f4557f4ade75013",
+      "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-22T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "2d70a46ba7a43d13aa03",
+      "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-22T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "4d6cc6c55fb6ce8451ce",
+      "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-22T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
     },
     {
       "id": "c5e761caf55380e212b8",
@@ -133,36 +203,6 @@
       "severity": "Élevée"
     },
     {
-      "id": "64c9a29ff2bc00dc7a36",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-20T15:26:44Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "69409391dcca332bda76",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-19T15:26:32Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "6ef2aa8a40362a04aa78",
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-19T15:17:34Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
       "id": "0f6b0cbc88128e070f65",
       "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
       "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
@@ -195,7 +235,7 @@
     {
       "id": "7251cd4d10757750d817",
       "title": "CVE-2026-152070 — Acronis Acronis Backup",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-152070",
       "source": "CISA KEV",
       "published_at": "2026-12-18T00:00:00Z",
@@ -833,26 +873,6 @@
       "severity": "Critique"
     },
     {
-      "id": "40ae5af93007fc8392db",
-      "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "b86f71847aa425850ffb",
-      "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "ad2b6a55da6370d39055",
       "title": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
@@ -867,26 +887,6 @@
       "title": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "1e660248c6771dfa6202",
-      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "bb65c62e93d259ec2f6d",
-      "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
       "source": "CERT-FR",
       "published_at": "2026-12-10T00:00:00Z",
       "category": "Vulnérabilité",
@@ -927,6 +927,46 @@
       "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-10T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "b86f71847aa425850ffb",
+      "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-10T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "bb65c62e93d259ec2f6d",
+      "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-10T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "1e660248c6771dfa6202",
+      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-10T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "40ae5af93007fc8392db",
+      "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
       "source": "CERT-FR Avis",
       "published_at": "2026-12-10T00:00:00Z",
       "category": "Vulnérabilité",
@@ -990,46 +1030,6 @@
       "source": "CERT-FR Alertes",
       "published_at": "2026-12-09T00:00:00Z",
       "category": "Alerte",
-      "severity": "Élevée"
-    },
-    {
-      "id": "ccea8b64b61e6046d94c",
-      "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "d9bd742e3250f743c589",
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "32fc37f5f44e4102f479",
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "b054e04ae5558264629c",
-      "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-09T00:00:00Z",
-      "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
