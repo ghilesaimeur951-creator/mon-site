@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-23T17:33:57Z",
+  "generated_at": "2026-12-23T22:10:55Z",
   "count": 250,
   "items": [
+    {
+      "id": "8d6fb431b6771e507464",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-23T20:56:29Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "fbf40d3e5166d55d4ef4",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-23T20:19:22Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "fd56b5cbea44658e9b09",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-23T18:33:14Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "789d5377403fddd6ccbd",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-23T17:40:49Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "4458228db7165350cdfb",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -73,6 +113,46 @@
       "severity": "Élevée"
     },
     {
+      "id": "1e521ebf36304beaa9d8",
+      "title": "CVE-2026-156442 — Quantum CatDV",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-156442",
+      "source": "CISA KEV",
+      "published_at": "2026-12-23T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "26a39d4f6755f91dfe61",
+      "title": "CVE-2026-156441 — Quantum CatDV",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-156441",
+      "source": "CISA KEV",
+      "published_at": "2026-12-23T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "c3098146f98b36d78192",
+      "title": "CVE-2026-125615 — Six Apart Movable Type",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-125615",
+      "source": "CISA KEV",
+      "published_at": "2026-12-23T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "a37a287a0aba3593bbd4",
+      "title": "CVE-2026-144980 — Six Apart Movable Type",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-144980",
+      "source": "CISA KEV",
+      "published_at": "2026-12-23T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
       "id": "f3449fcf073e300b23ab",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
@@ -133,36 +213,6 @@
       "severity": "Info"
     },
     {
-      "id": "a975261c6ae60f38284c",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22T11:11:31Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "274032c4af2c78e38291",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22T10:05:05Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "9cf35704c6e8993b952d",
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22T09:01:11Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
       "id": "48b68986e05ea7bb81d7",
       "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
@@ -221,16 +271,6 @@
       "published_at": "2026-12-22T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "c5e761caf55380e212b8",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-21T23:00:16Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "f432caf154da4852ea75",
@@ -1963,26 +2003,6 @@
       "severity": "Critique"
     },
     {
-      "id": "14ceebc4f5c30c35fc6f",
-      "title": "CVE-2025-61624 — Fortinet Multiple Products",
-      "summary": "FortiOS, FortiPAM, FortiProxy, and FortiSwitchManager contain a path traversal vulnerability that may allow an authenticated attacker with admin profile and at least read-write permissions to write or delete arbitrary files via specific CLI commands.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2025-61624",
-      "source": "CISA KEV",
-      "published_at": "2026-10-16T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "3ca0e95284a3c84256fc",
-      "title": "CVE-2026-21589 — Atlassian Multiple Products",
-      "summary": "Multiple Atlassian products (Bitbucket Data Center ,Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center, Crowd Data Center, Crucible and Fisheye) contain a files or directories accessible to external parties vulnerability which could allow an unauthenticated attacker to access specific files within the web application root directory in affected versions.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-21589",
-      "source": "CISA KEV",
-      "published_at": "2026-10-15T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
       "id": "5f03656d9ef91deeb46a",
       "title": "[MàJ] Multiples vulnérabilités dans Ivanti Connect Secure (ICS) (14 octobre 2026)",
       "summary": "[Mise à jour du 2 novembre 2026] Le 29 octobre 2026, Ivanti a mis à jour son avis de sécurité du 13 octobre 2026 pour ajouter deux vulnérabilités (CVE-2026-111357 et CVE-2026-118527). Celles-ci permettent à un attaquant authentifié d'élever ses privilèges et de téléverser un fichier arbitraire...",
@@ -1991,26 +2011,6 @@
       "published_at": "2026-10-14T00:00:00Z",
       "category": "Alerte",
       "severity": "Élevée"
-    },
-    {
-      "id": "8f88cbd034fad006ff64",
-      "title": "CVE-2026-105134 — Ahsay AhsayCBS",
-      "summary": "Ahsay AhsayCBS contains a command injection vulnerability that could allow a remote attacker to execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s /rps/api/json/UpdateReceivers.do endpoint. This vulnerability can be chained with CVE-2026-105133.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-105134",
-      "source": "CISA KEV",
-      "published_at": "2026-10-14T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "fcbf094db653a6d59f51",
-      "title": "CVE-2026-76519 — Cisco Secure Email Gateway",
-      "summary": "Cisco Secure Email Gateway contains a relative path traversal vulnerability that could allow an unauthenticated, remote attacker to write arbitrary files on the underlying operating system.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-76519",
-      "source": "CISA KEV",
-      "published_at": "2026-10-14T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "4ba4f2abd6b7bd5e6166",
