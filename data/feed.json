@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-24T09:20:38Z",
+  "generated_at": "2026-12-24T16:40:20Z",
   "count": 250,
   "items": [
+    {
+      "id": "a71864a518900ff6a13f",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-24T14:00:43Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "af18d1c017e4f059956c",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-24T13:02:50Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "149133e2d413c7a46f70",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-24T10:50:25Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "1b7ae7f779631e123a84",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-24T09:49:51Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "a6df76632ee6ac9900dc",
+      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-24T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "95037c3794663a6d0268",
+      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-24T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
     {
       "id": "8d6fb431b6771e507464",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -171,46 +231,6 @@
       "published_at": "2026-12-22T21:25:12Z",
       "category": "Incident",
       "severity": "Moyenne"
-    },
-    {
-      "id": "93602a7abf7a5d91c946",
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22T18:50:58Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "bf5cae539fd59ecf62b2",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22T16:32:08Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "2b58a55869d5c2f8abc9",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22T15:36:47Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "3e2165c83fe6763132b3",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22T12:17:34Z",
-      "category": "Actualité",
-      "severity": "Info"
     },
     {
       "id": "48b68986e05ea7bb81d7",
@@ -953,16 +973,6 @@
       "severity": "Critique"
     },
     {
-      "id": "c58ef5f590f1487b9b9c",
-      "title": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "cb5048d610272e6ad372",
       "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
       "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
@@ -970,16 +980,6 @@
       "source": "CERT-FR Alertes",
       "published_at": "2026-12-10T00:00:00Z",
       "category": "Alerte",
-      "severity": "Élevée"
-    },
-    {
-      "id": "b86f71847aa425850ffb",
-      "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
@@ -1017,6 +1017,16 @@
       "title": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-10T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "c58ef5f590f1487b9b9c",
+      "title": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
       "source": "CERT-FR Avis",
       "published_at": "2026-12-10T00:00:00Z",
       "category": "Vulnérabilité",
@@ -1487,7 +1497,7 @@
       "title": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
-      "source": "CERT-FR",
+      "source": "CERT-FR Avis",
       "published_at": "2026-11-19T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
@@ -2490,16 +2500,6 @@
       "source": "CERT-FR Alertes",
       "published_at": "2025-12-05T00:00:00Z",
       "category": "Alerte",
-      "severity": "Élevée"
-    },
-    {
-      "id": "b185754902f1aba4c35b",
-      "title": "🇬🇧 Mobile phones : Threat landscape since 2015 (26 novembre 2025)",
-      "summary": "Version française: 🇫🇷 Mobile phones are an integral part of everyday life. Their use in every aspect of life, personal as well as professional, makes them a prime target for malicious actors. Mobile phones actually offer unique opportunities for attackers, stemming from their specific use and...",
-      "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-013/",
-      "source": "CERT-FR Menaces",
-      "published_at": "2025-11-26T00:00:00Z",
-      "category": "Menace",
       "severity": "Élevée"
     }
   ]
