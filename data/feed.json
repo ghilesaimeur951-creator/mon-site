@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-24T16:40:20Z",
+  "generated_at": "2026-12-24T21:30:43Z",
   "count": 250,
   "items": [
+    {
+      "id": "58f4d3493225aaf308f4",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-24T20:35:45Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
     {
       "id": "a71864a518900ff6a13f",
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -219,16 +229,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
       "source": "BleepingComputer",
       "published_at": "2026-12-22T22:32:06Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "f3f81b378d71d086fc07",
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22T21:25:12Z",
       "category": "Incident",
       "severity": "Moyenne"
     },
