@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-25T08:19:20Z",
+  "generated_at": "2026-12-25T15:52:22Z",
   "count": 250,
   "items": [
+    {
+      "id": "e20a35b45bf7aaf4769a",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-25T15:21:32Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
     {
       "id": "58f4d3493225aaf308f4",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -221,16 +231,6 @@
       "published_at": "2026-12-23T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "f3449fcf073e300b23ab",
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22T22:32:06Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "48b68986e05ea7bb81d7",
