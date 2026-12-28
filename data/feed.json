@@ -1,7 +1,127 @@
 {
-  "generated_at": "2026-12-28T10:35:44Z",
+  "generated_at": "2026-12-28T21:08:27Z",
   "count": 250,
   "items": [
+    {
+      "id": "88d1867898fb0b68bf27",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-28T19:59:35Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "253a7835f2b990457fa3",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-28T15:45:22Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "d4219c9c6918bb93f8cc",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-28T15:23:54Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "8acc890e49f2f1721bd7",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-28T14:39:18Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "a10e6d78103dae6e5562",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-28T13:28:56Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "017f14f3972ee8ebbda9",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-28T12:23:41Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "ee228cff87b7952a4d8c",
+      "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-28T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "3cfffee60511dd9c304f",
+      "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-28T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "22d20d04c41f752f7cbe",
+      "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+      "source": "CERT-FR",
+      "published_at": "2026-12-28T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "5b94f434569ecf9f5223",
+      "title": "CVE-2026-152654 — SonicWall SMA1000 Appliances",
+      "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-152654",
+      "source": "CISA KEV",
+      "published_at": "2026-12-28T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "d54843e67f5d165f42dd",
+      "title": "CVE-2026-139968 — Six Apart Movable Type",
+      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-139968",
+      "source": "CISA KEV",
+      "published_at": "2026-12-28T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "889e49f7e7dcf3e5fc72",
+      "title": "CVE-2026-155261 — Rocket Software Rocket Terminal Emulator",
+      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-155261",
+      "source": "CISA KEV",
+      "published_at": "2026-12-28T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
     {
       "id": "38569d1f2dc8e07e280a",
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -93,26 +213,6 @@
       "severity": "Élevée"
     },
     {
-      "id": "149133e2d413c7a46f70",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-24T10:50:25Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "1b7ae7f779631e123a84",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-24T09:49:51Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
       "id": "a6df76632ee6ac9900dc",
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
       "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
@@ -131,46 +231,6 @@
       "published_at": "2026-12-24T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
-    },
-    {
-      "id": "8d6fb431b6771e507464",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-23T20:56:29Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "fbf40d3e5166d55d4ef4",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-23T20:19:22Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "fd56b5cbea44658e9b09",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-23T18:33:14Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "789d5377403fddd6ccbd",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-23T17:40:49Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "fdc217078db3eae54861",
@@ -813,16 +873,6 @@
       "severity": "Élevée"
     },
     {
-      "id": "31b73be758e363a706fc",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-11T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "11c1b2613cea1d2e415e",
       "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
@@ -893,16 +943,6 @@
       "severity": "Élevée"
     },
     {
-      "id": "8c2927d8769934a0e4f9",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-11T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "9ad0efc9322610092eff",
       "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
@@ -933,16 +973,6 @@
       "severity": "Élevée"
     },
     {
-      "id": "deed4f9130e528b0883f",
-      "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
-      "source": "CERT-FR",
-      "published_at": "2026-12-11T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
       "id": "30eedc2366d6d1ed880f",
       "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
       "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
@@ -957,6 +987,36 @@
       "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-11T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "deed4f9130e528b0883f",
+      "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-11T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "31b73be758e363a706fc",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+      "source": "CERT-FR Avis",
+      "published_at": "2026-12-11T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Élevée"
+    },
+    {
+      "id": "8c2927d8769934a0e4f9",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
       "source": "CERT-FR Avis",
       "published_at": "2026-12-11T00:00:00Z",
       "category": "Vulnérabilité",
@@ -980,36 +1040,6 @@
       "source": "CERT-FR Alertes",
       "published_at": "2026-12-10T00:00:00Z",
       "category": "Alerte",
-      "severity": "Élevée"
-    },
-    {
-      "id": "bb65c62e93d259ec2f6d",
-      "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Élevée"
-    },
-    {
-      "id": "1e660248c6771dfa6202",
-      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "40ae5af93007fc8392db",
-      "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-      "source": "CERT-FR Avis",
-      "published_at": "2026-12-10T00:00:00Z",
-      "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
@@ -1973,26 +2003,6 @@
       "severity": "Critique"
     },
     {
-      "id": "c89975b731c271e084fa",
-      "title": "CVE-2026-96652 — Plex Media Server",
-      "summary": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability which could allow an attacker using any X-Plex-Token value to include a full URL in the 'protocol' parameter and force the Plex server to POST to the attacker's chosen destination. This vulnerability can be chained with CVE-2026-96654, CVE-2026-96655, and CVE-2026-96656.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-96652",
-      "source": "CISA KEV",
-      "published_at": "2026-10-20T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "8ebbe2b3427d87968187",
-      "title": "CVE-2026-110936 — Siemens Software Center",
-      "summary": "Siemens Software Center contains an uncontrolled search path element vulnerability that could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-110936",
-      "source": "CISA KEV",
-      "published_at": "2026-10-20T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
       "id": "57d924ef3e3c0bfa4a93",
       "title": "Bulletin d'actualité CERTFR-2026-ACT-044 (19 octobre 2026)",
       "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
@@ -2001,16 +2011,6 @@
       "published_at": "2026-10-19T00:00:00Z",
       "category": "Alerte",
       "severity": "Élevée"
-    },
-    {
-      "id": "c06cf521522e7eb0cf54",
-      "title": "CVE-2026-102764 — BeyondTrust Remote Support",
-      "summary": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-102764",
-      "source": "CISA KEV",
-      "published_at": "2026-10-16T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "5f03656d9ef91deeb46a",
