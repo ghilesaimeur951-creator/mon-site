@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-28T21:08:27Z",
+  "generated_at": "2026-12-29T03:40:02Z",
   "count": 250,
   "items": [
+    {
+      "id": "60cc62fe113ab322c08d",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-28T22:51:08Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "fe0500f066b85751ee35",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-28T21:37:41Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "88d1867898fb0b68bf27",
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -190,26 +210,6 @@
       "source": "BleepingComputer",
       "published_at": "2026-12-24T20:35:45Z",
       "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "a71864a518900ff6a13f",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-24T14:00:43Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "af18d1c017e4f059956c",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-24T13:02:50Z",
-      "category": "Vulnérabilité",
       "severity": "Élevée"
     },
     {
