@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-29T11:38:21Z",
+  "generated_at": "2026-12-29T19:07:09Z",
   "count": 250,
   "items": [
+    {
+      "id": "20719502430677a89b8d",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-29T16:32:43Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "61e898a4bad8cab8ca99",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-29T15:00:16Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "2f3dff4861db88dad43e",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-29T14:43:10Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
+    {
+      "id": "384c237ec4143596b020",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-29T12:28:42Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
     {
       "id": "78317cad05ec47a923fe",
       "title": "Microsoft Defender fails to block malicious sites on iPhones",
@@ -31,6 +71,46 @@
       "published_at": "2026-12-29T08:14:58Z",
       "category": "Incident",
       "severity": "Moyenne"
+    },
+    {
+      "id": "e7d253f28342a5e43b21",
+      "title": "CVE-2026-161211 — Validator Nu.Validator",
+      "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-161211",
+      "source": "CISA KEV",
+      "published_at": "2026-12-29T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "be838b9d42f8702ea76c",
+      "title": "CVE-2026-52728 — pluginsGLPI GenericObject",
+      "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-52728",
+      "source": "CISA KEV",
+      "published_at": "2026-12-29T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "79b3c1d53416cf35058a",
+      "title": "CVE-2020-15175 — GLPI Project / Teclib GLPI",
+      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2020-15175",
+      "source": "CISA KEV",
+      "published_at": "2026-12-29T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "266f0ae2025a72bed5e6",
+      "title": "CVE-2026-149358 — CAREL boss Supervisors",
+      "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-149358",
+      "source": "CISA KEV",
+      "published_at": "2026-12-29T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
     },
     {
       "id": "60cc62fe113ab322c08d",
@@ -173,46 +253,6 @@
       "severity": "Critique"
     },
     {
-      "id": "38569d1f2dc8e07e280a",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-27T16:40:59Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "f3a6a4f5a1c8a7d8f4f8",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-27T15:37:46Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
-      "id": "d83bcec0872da0222a12",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-26T16:49:38Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "a5074d175fa4fdbc43be",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-26T15:32:34Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
       "id": "a6df76632ee6ac9900dc",
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
       "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
@@ -224,8 +264,8 @@
     },
     {
       "id": "95037c3794663a6d0268",
-      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
-      "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+      "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le descriptif des vulnérabilités corrigées...",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
       "source": "CERT-FR",
       "published_at": "2026-12-24T00:00:00Z",
@@ -1961,46 +2001,6 @@
       "published_at": "2026-10-20T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
-    },
-    {
-      "id": "9b569463d5a2836422a8",
-      "title": "CVE-2026-106931 — EG Secure Solutions SiteGuard Server Edition",
-      "summary": "EG Secure Solutions SiteGuard Server Edition contains an OS command injection vulnerability which may allow an attacker to execute arbitrary OS commands with root or SYSTEM privileges on the system running the affected product.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-106931",
-      "source": "CISA KEV",
-      "published_at": "2026-10-20T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "b44e83326e6d3c4ffe4f",
-      "title": "CVE-2026-96656 — Plex Media Server",
-      "summary": "Plex Media Server contains an external control of file name or path vulnerability which can allow an admin user to write arbitrary files that may be executed on load. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96655.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-96656",
-      "source": "CISA KEV",
-      "published_at": "2026-10-20T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "976dd6a2f5652000c494",
-      "title": "CVE-2026-96655 — Plex Media Server",
-      "summary": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability that could allow an authenticated user to request arbitrary internal or external addresses via the '/video/:/transcode/universal' path parameter. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96656.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-96655",
-      "source": "CISA KEV",
-      "published_at": "2026-10-20T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "bfbdad1abdb4456ea4e3",
-      "title": "CVE-2026-96654 — Plex Media Server",
-      "summary": "Plex Media Server contains an improper neutralization of encoded URI schemes in a web page vulnerability that could allow an attacker to call other plugins' functions and supply their own parameters. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96655, and CVE-2026-96656.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-96654",
-      "source": "CISA KEV",
-      "published_at": "2026-10-20T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "57d924ef3e3c0bfa4a93",
