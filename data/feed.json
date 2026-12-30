@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-29T19:07:09Z",
+  "generated_at": "2026-12-30T00:31:35Z",
   "count": 250,
   "items": [
+    {
+      "id": "4366badecf792280f136",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-29T20:36:45Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "eaf74871c5d0baa0cae3",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-29T19:17:32Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
     {
       "id": "20719502430677a89b8d",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -169,26 +189,6 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
       "source": "BleepingComputer",
       "published_at": "2026-12-28T14:39:18Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "a10e6d78103dae6e5562",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-28T13:28:56Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "017f14f3972ee8ebbda9",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-28T12:23:41Z",
       "category": "Actualité",
       "severity": "Info"
     },
