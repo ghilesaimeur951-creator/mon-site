@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-30T15:24:19Z",
+  "generated_at": "2026-12-30T21:30:19Z",
   "count": 250,
   "items": [
+    {
+      "id": "629a24309f39db1d19bb",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-30T16:31:42Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
+    {
+      "id": "57c79ee1ef3be58aa47d",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-30T15:26:18Z",
+      "category": "Menace",
+      "severity": "Élevée"
+    },
     {
       "id": "051b920a557d2ddd9232",
       "title": "Apache Software Foundation discloses breach, resets credentials",
@@ -81,6 +101,86 @@
       "published_at": "2026-12-30T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Élevée"
+    },
+    {
+      "id": "80f8c77c60dc5eb827c0",
+      "title": "CVE-2026-107105 — Trellix Trellix HX Console",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-107105",
+      "source": "CISA KEV",
+      "published_at": "2026-12-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "5496ff585a3d69f600e1",
+      "title": "CVE-2026-149566 — Broadcom VMware vCenter",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-149566",
+      "source": "CISA KEV",
+      "published_at": "2026-12-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "a354f43ff9e58befa386",
+      "title": "CVE-2026-13403 — Trellix Trellix HX Console",
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-13403",
+      "source": "CISA KEV",
+      "published_at": "2026-12-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "054b6af6ba2ce5f5139a",
+      "title": "CVE-2026-107101 — Trellix Trellix HX Console",
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-107101",
+      "source": "CISA KEV",
+      "published_at": "2026-12-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "d79c735b925c05daf78a",
+      "title": "CVE-2026-94182 — PaperCut PaperCut NG/MF",
+      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-94182",
+      "source": "CISA KEV",
+      "published_at": "2026-12-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "528ef931f42ec81ecf20",
+      "title": "CVE-2026-160616 — PaperCut PaperCut NG/MF",
+      "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-160616",
+      "source": "CISA KEV",
+      "published_at": "2026-12-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "0c20a295cd966416a628",
+      "title": "CVE-2026-160618 — PaperCut NG/MF",
+      "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-160618",
+      "source": "CISA KEV",
+      "published_at": "2026-12-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
+    },
+    {
+      "id": "8b5674a84b62c4c2003e",
+      "title": "CVE-2026-160619 — PaperCut MF",
+      "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-160619",
+      "source": "CISA KEV",
+      "published_at": "2026-12-30T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
     },
     {
       "id": "4366badecf792280f136",
@@ -163,16 +263,6 @@
       "severity": "Critique"
     },
     {
-      "id": "e19ccfcf9c60494b20ad",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-29T08:14:58Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
       "id": "e7d253f28342a5e43b21",
       "title": "CVE-2026-161211 — Validator Nu.Validator",
       "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
@@ -211,16 +301,6 @@
       "published_at": "2026-12-29T00:00:00Z",
       "category": "Vulnérabilité",
       "severity": "Critique"
-    },
-    {
-      "id": "60cc62fe113ab322c08d",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-28T22:51:08Z",
-      "category": "Incident",
-      "severity": "Moyenne"
     },
     {
       "id": "ee228cff87b7952a4d8c",
@@ -1893,46 +1973,6 @@
       "severity": "Critique"
     },
     {
-      "id": "c619bd9992741f822ed2",
-      "title": "CVE-2026-41709 — Broadcom VMware ESX",
-      "summary": "Broadcom VMWare ESX contains an insufficient logging vulnerability that could allow a malicious actor with admin access to perform certain operations without being logged.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-41709",
-      "source": "CISA KEV",
-      "published_at": "2026-10-28T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "806b3f3d60f1c54e181f",
-      "title": "CVE-2026-46300 — Linux Kernel",
-      "summary": "Linux Kernel contains a missing initialization of a variable vulnerability that could allow for unintended modification of page-cache-backed data via failure to preserve the shared-fragment marker during socket buffer coalescing, causing ESP input processing to decrypt shared fragments in place. This vulnerability can be chained with CVE-2026-109618 and CVE-2026-109619 to implant PHP webshells and run commands as root.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-46300",
-      "source": "CISA KEV",
-      "published_at": "2026-10-28T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "52c0ca0548256934c88e",
-      "title": "CVE-2026-48356 — Adobe Commerce and Magento",
-      "summary": "Adobe Commerce and Magento contain an unrestricted upload of file with dangerous type vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the victim's account or session.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-48356",
-      "source": "CISA KEV",
-      "published_at": "2026-10-27T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "fa779c630da62df046af",
-      "title": "CVE-2026-111497 — Google Brotli",
-      "summary": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-111497",
-      "source": "CISA KEV",
-      "published_at": "2026-10-27T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
       "id": "5c3a2ad0f7f8ad3b7a60",
       "title": "Bulletin d'actualité CERTFR-2026-ACT-045 (26 octobre 2026)",
       "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
@@ -1941,46 +1981,6 @@
       "published_at": "2026-10-26T00:00:00Z",
       "category": "Alerte",
       "severity": "Élevée"
-    },
-    {
-      "id": "e4c05c269f7615577906",
-      "title": "CVE-2026-109618 — PHP Group PHP",
-      "summary": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-109618",
-      "source": "CISA KEV",
-      "published_at": "2026-10-26T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "4240746652ecab59f89c",
-      "title": "CVE-2026-109619 — PHP Group PHP",
-      "summary": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-109619",
-      "source": "CISA KEV",
-      "published_at": "2026-10-26T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "9f3964d3ae933a5eaaa9",
-      "title": "CVE-2026-114625 — Arista VeloCloud Orchestrator",
-      "summary": "Arista VeloCloud Orchestrator on-prem contains a SQL injection vulnerability that may allow a remote attacker to access privileged internal functionality and impact the VCO host. Successful exploitation may compromise the confidentiality, integrity, and availability of the orchestrator and data managed by the orchestrator.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-114625",
-      "source": "CISA KEV",
-      "published_at": "2026-10-23T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "00263df9e713d29ead32",
-      "title": "CVE-2026-110447 — Collabora Collabora Online – Built-in CODE Server",
-      "summary": "Collabora Collabora Online – Built-in CODE Server when used within the NextCloud platform contains an OS command injection vulnerability that allows for remote code execution when the CODE server isn't running.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-110447",
-      "source": "CISA KEV",
-      "published_at": "2026-10-23T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "0f4de67236acef69e14f",
