@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-31T01:55:39Z",
+  "generated_at": "2026-12-31T08:48:29Z",
   "count": 250,
   "items": [
+    {
+      "id": "16068588fa302a3db17c",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-31T08:15:23Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "3fee2b81669429e6ae3d",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -251,16 +261,6 @@
       "published_at": "2026-12-29T12:28:42Z",
       "category": "Incident",
       "severity": "Moyenne"
-    },
-    {
-      "id": "78317cad05ec47a923fe",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-29T10:56:50Z",
-      "category": "Actualité",
-      "severity": "Info"
     },
     {
       "id": "e7d253f28342a5e43b21",
