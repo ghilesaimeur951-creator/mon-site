@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-30T21:30:19Z",
+  "generated_at": "2026-12-31T01:55:39Z",
   "count": 250,
   "items": [
+    {
+      "id": "3fee2b81669429e6ae3d",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-30T22:47:28Z",
+      "category": "Actualité",
+      "severity": "Info"
+    },
     {
       "id": "629a24309f39db1d19bb",
       "title": "Princess Cruises phishing emails use real customer booking data",
@@ -251,16 +261,6 @@
       "published_at": "2026-12-29T10:56:50Z",
       "category": "Actualité",
       "severity": "Info"
-    },
-    {
-      "id": "f1b4936fcbbad5c8f66f",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-29T09:16:32Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
     },
     {
       "id": "e7d253f28342a5e43b21",
