@@ -1,16 +1,56 @@
 {
-  "generated_at": "2026-12-31T08:48:29Z",
+  "generated_at": "2026-12-31T16:52:59Z",
   "count": 250,
   "items": [
     {
+      "id": "58c9aaacdb16caa325b2",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-31T16:14:11Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "58bff2b7022783af726e",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-31T15:49:47Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
+      "id": "016367f8df8f297f514b",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-31T14:45:30Z",
+      "category": "Incident",
+      "severity": "Moyenne"
+    },
+    {
       "id": "16068588fa302a3db17c",
-      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "source": "BleepingComputer",
       "published_at": "2026-12-31T08:15:23Z",
       "category": "Actualité",
       "severity": "Info"
+    },
+    {
+      "id": "666024540a0566da56f0",
+      "title": "CVE-2026-160777 — Halo Service Solutions HaloPSA",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-160777",
+      "source": "CISA KEV",
+      "published_at": "2026-12-31T00:00:00Z",
+      "category": "Vulnérabilité",
+      "severity": "Critique"
     },
     {
       "id": "3fee2b81669429e6ae3d",
@@ -233,36 +273,6 @@
       "severity": "Info"
     },
     {
-      "id": "61e898a4bad8cab8ca99",
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-29T15:00:16Z",
-      "category": "Menace",
-      "severity": "Élevée"
-    },
-    {
-      "id": "2f3dff4861db88dad43e",
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-29T14:43:10Z",
-      "category": "Actualité",
-      "severity": "Info"
-    },
-    {
-      "id": "384c237ec4143596b020",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-29T12:28:42Z",
-      "category": "Incident",
-      "severity": "Moyenne"
-    },
-    {
       "id": "e7d253f28342a5e43b21",
       "title": "CVE-2026-161211 — Validator Nu.Validator",
       "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
@@ -375,12 +385,12 @@
     {
       "id": "95037c3794663a6d0268",
       "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
-      "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le descriptif des vulnérabilités corrigées...",
+      "summary": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les vulnérabilités citées à cause d'incompatibilités dans des bibliothèques tierces...",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
       "source": "CERT-FR",
       "published_at": "2026-12-24T00:00:00Z",
       "category": "Vulnérabilité",
-      "severity": "Élevée"
+      "severity": "Critique"
     },
     {
       "id": "fdc217078db3eae54861",
@@ -1957,16 +1967,6 @@
       "title": "CVE-2026-97229 — GitLab Community Edition and Enterprise Edition",
       "summary": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-97229",
-      "source": "CISA KEV",
-      "published_at": "2026-10-29T00:00:00Z",
-      "category": "Vulnérabilité",
-      "severity": "Critique"
-    },
-    {
-      "id": "fc3b179ff2c6e7c3be39",
-      "title": "CVE-2026-76418 — Cisco Secure Firewall ASA Software and Cisco Secure FTD Software",
-      "summary": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog#CVE-2026-76418",
       "source": "CISA KEV",
       "published_at": "2026-10-29T00:00:00Z",
       "category": "Vulnérabilité",
