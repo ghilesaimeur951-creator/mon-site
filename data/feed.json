@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:58:09Z",
+  "generated_at": "2027-01-02T13:00:09Z",
   "count": 250,
   "items": [
     {
@@ -105,7 +105,7 @@
     {
       "id": "051b920a557d2ddd9232",
       "title": "Apache Software Foundation discloses breach, resets credentials",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "source": "BleepingComputer",
       "published_at": "2026-12-30T13:58:29Z",
